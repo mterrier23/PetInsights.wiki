@@ -3,7 +3,7 @@
 
 ## Poster
 
-[PetInsight's Poster](https://github.com/mterrier23/PetInsights/blob/master/Project%20Report/Presentation%20Poster%20PDF.pdf)
+[PetInsight's Poster](https://github.com/mterrier23/PetInsights/blob/master/Project%20Report/Presentation%20Poster.pdf)
 
 
 ## Presentation
